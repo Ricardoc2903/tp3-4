@@ -41,6 +41,7 @@ iframe{
   gap: 1rem;
   font-size: 1.5rem;
   list-style: none;
+  flex-wrap: wrap;
 }
 
 .flex a{
